@@ -1,41 +1,49 @@
-<h1 align="center" style="color: #00FFC8">Sup, I'm Umer</h1>
-
-<h3 align="center">Innovative AI projects coming soon...</h3>
-<h2 align="center">Skills</h2>
 <p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="Javascript" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" title="Bootstrap" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" title="C" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://i.ibb.co/jDHjxy4/pngwing-com-removebg-preview.png" title="SQL" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="JAVA" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#" width="50" height="50"/>  
+  <a href="https://muzikphollows.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/hello-night.svg">
+    <img src="art/hello-day.svg" width="100%" alt="Hi, I’m Umer. A glowing pink letter U with two blinking cyan eyes hangs over dark water, and someone small stands below it.">
+  </picture></a>
 </p>
 
-<h2 align="center">Tech Stack</h2>
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-line.svg" title="Adobe Illustrator" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" title="Adobe Photoshop" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="Visual Studio Code" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg" title="NodeJS" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" title="Prisma" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" title="GraphQL" width="50" height="50"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg" title="GraphQL" width="50" height="50"/>&nbsp;&nbsp;
+<p align="center">I make software, music and artwork.</p>
 
+<p align="center">
+  <img src="art/csharp.svg" alt="C#" title="C#">
+  <img src="art/javascript.svg" alt="JavaScript" title="JavaScript">
+  <img src="art/python.svg" alt="Python" title="Python">
+  <img src="art/java.svg" alt="Java" title="Java">
+  <img src="art/c.svg" alt="C" title="C">
+  <img src="art/sql.svg" alt="SQL" title="SQL">
+  <img src="art/html5.svg" alt="HTML" title="HTML">
+  <img src="art/css3.svg" alt="CSS" title="CSS">
+  <img src="art/react.svg" alt="React" title="React">
+  <img src="art/nodejs.svg" alt="Node.js" title="Node.js">
+  <img src="art/graphql.svg" alt="GraphQL" title="GraphQL">
+  <img src="art/prisma.svg" alt="Prisma" title="Prisma">
+  <img src="art/bootstrap.svg" alt="Bootstrap" title="Bootstrap">
+  <img src="art/photoshop.svg" alt="Photoshop" title="Photoshop">
+  <img src="art/illustrator.svg" alt="Illustrator" title="Illustrator">
+  <img src="art/figma.svg" alt="Figma" title="Figma">
+  <img src="art/git.svg" alt="Git" title="Git">
+  <img src="art/vscode.svg" alt="VS Code" title="VS Code">
+  <img src="art/postman.svg" alt="Postman" title="Postman">
 </p>
 
-<br>
+<p align="center">
+  <a href="https://muzikphollows.vercel.app">Muzik PHollows</a>, my music and artwork<br>
+  <a href="https://github.com/Umer-Amir/Pulse-Canvas">PulseCanvas</a>, a music visualizer in C#<br>
+  <a href="https://github.com/Umer-Amir/AHK_Scripts">AHK Scripts</a>, shortcuts for Windows<br>
+  <a href="https://github.com/Umer-Amir/Handwriting-to-Text">Handwriting to Text</a>, in MATLAB
+</p>
 
+<p align="center">
+  <img src="art/year.svg" width="100%" alt="My last year on GitHub, one bar a week, drawn like a sound wave">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/streak-night.svg"><img src="art/streak-day.svg" width="392" alt="My contributions and streak"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="art/languages-night.svg"><img src="art/languages-day.svg" width="392" alt="My top languages by commit"></picture>
+</p>
 
-<div align="center">
-<img align="center" src="https://streak-stats.demolab.com?user=Umer-Amir&theme=dark&hide_border=true&ring=00FFC8&currStreakLabel=00FFC8&background=5%2C00FFC81D%2C00EBD74D&fire=EB5454&dates=EBEBEB" alt="Umer's Github Stats" width = 400><br>
-<img  align="center"src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umer-Amir&layout=compact&langs_count=10&theme=transparent" alt="Umer's Github Stats" width = 300 height = 250><br>
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Umer-Amir&theme=nord_dark" alt="Top Languages" height="158" />
-  <br>
-<img align="center" src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FUmer-Amir&label=Views&labelColor=%23000000&countColor=%23303030&style=flat-square"/>
+<p align="center"><sub>
+  <a href="https://open.spotify.com/artist/3zZZNgC7qUT22PZvEpxePW">Spotify</a> · <a href="https://www.youtube.com/@muzikphollows">YouTube</a> · <a href="https://www.instagram.com/umeramir17/">Instagram</a>
+</sub></p>
+
+<p align="center"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FUmer-Amir&amp;label=views&amp;labelColor=%2330363d&amp;countColor=%23848d97&amp;style=flat-square" alt="Profile views"></p>
