@@ -1,4 +1,4 @@
-// Draws the moving stats on the profile page from GitHub's own numbers. Runs once a day, see .github/workflows/stats.yml.
+// Draws the moving stats on the profile page from GitHub's own numbers. Runs every three hours, see .github/workflows/stats.yml.
 import { readFileSync, writeFileSync } from "node:fs";
 const USER = "Umer-Amir", ART = new URL("../art/", import.meta.url);
 const PINK = "#ff1493", CYAN = "#12b3c7", GREY = "#848d97";
@@ -15,11 +15,12 @@ async function numbers() {
   for (let y = start; y <= new Date().getUTCFullYear(); y++) {
     const c = (await ask(`query($u:String!,$a:DateTime!,$b:DateTime!){user(login:$u){contributionsCollection(from:$a,to:$b){
       contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
-      commitContributionsByRepository(maxRepositories:100){contributions{totalCount} repository{primaryLanguage{name}}}}}}`,
+      commitContributionsByRepository(maxRepositories:100){contributions{totalCount} repository{nameWithOwner primaryLanguage{name}}}}}}`,
       { u: USER, a: `${y}-01-01T00:00:00Z`, b: `${y}-12-31T23:59:59Z` })).contributionsCollection;
     total += c.contributionCalendar.totalContributions;
     for (const w of c.contributionCalendar.weeks) for (const d of w.contributionDays) days.set(d.date, d.contributionCount);
-    for (const r of c.commitContributionsByRepository) { const l = r.repository.primaryLanguage?.name; if (l) langs[l] = (langs[l] ?? 0) + r.contributions.totalCount; }
+    for (const r of c.commitContributionsByRepository) { if (r.repository.nameWithOwner === `${USER}/${USER}`) continue;  // this page draws the chart, so it stays out of it
+      const l = r.repository.primaryLanguage?.name; if (l) langs[l] = (langs[l] ?? 0) + r.contributions.totalCount; }
   }
   return { total, days, langs };
 }
