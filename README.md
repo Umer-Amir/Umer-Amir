@@ -5,7 +5,7 @@
   </picture></a>
 </p>
 
-<p align="center">I make software, music and artwork.</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/line-night.svg"><img src="art/line-day.svg" width="440" alt="I make software, music and artwork"></picture></p>
 
 <p align="center">
   <img src="art/csharp.svg" alt="C#" title="C#">
